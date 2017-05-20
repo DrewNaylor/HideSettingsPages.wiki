@@ -1,0 +1,6 @@
+There are a few places that I pulled the list of Settings app pages from and here they are:
+
+- Windows (Phone) Central: "How to hide Settings pages in the Windows 10 Creators Update"
+- WinAero: "ms-settings Commands in Windows 10 Creators Update"
+
+For the Cortana pages (with the exception of the main "Cortana" page,) I figured them out myself. For clarity, 

@@ -1,4 +1,4 @@
-Here are a few screenshots I took to demonstrate features of HideSettingsPages.
+Here are a few screenshots I took to demonstrate features of HideSettingsPages. You can view them at full size by opening them in a new tab.
 
 First, hiding pages:
 

@@ -1,7 +1,7 @@
 These are the readme documents included with HideSettingsPages. No changes have occurred unless Markdown didn't like something. Please be aware that code blocks in Markdown don't have word wrap at least according to my experience with making this Wiki page.
 
 ***
-HideSettingsPages 0.3:
+## HideSettingsPages 0.3:
 ```
 If you are reading this in Notepad or another text editor, it displays best in Word Wrap view. Click on Format>Word Wrap on the top bar. Notepad++ users will find it under View>Word Wrap.
 

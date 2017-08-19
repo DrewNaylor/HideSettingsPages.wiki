@@ -8,8 +8,8 @@ If you are reading this in Notepad or another text editor, it displays best in W
 
 HideSettingsPages -- Version 0.3 Beta -- 8/18/2016 (US date layout).
 
-MD5 checksum of "HideSettingsPages.exe" after extraction:		2443FD15F3D346C7C655B5243AA80357
-MD5 checksum of "hsp_registry-helper.exe" after extraction:		7C332B5F7F3C2E8888519AA041AA7561
+MD5 checksum of "HideSettingsPages.exe" after extraction:		6E90FC3013CCF7D16D2BDE954F232CAC
+MD5 checksum of "hsp_registry-helper.exe" after extraction:		8952A9902321FC14A20793E0B70AF76E
 MD5 checksum of "EmergencyUndoAllChanges.reg" after extraction:	743D453E4BB9D2FCB39E746C72D3EF1C
 
 You can use a tool called MD5Check http://www.angusj.com/delphi/ to compare the hashes.

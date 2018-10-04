@@ -4,4 +4,5 @@ Today (October 3, 2018), I present `CrLf2Semicolon`, a new piece of software tha
 
 Currently, `CrLf2Semicolon` is available in [HideSettingsPages\CrLf2Semicolon](https://github.com/DrewNaylor/HideSettingsPages/tree/master/CrLf2Semicolon). I don't have a CI thing set up yet, but I probably should.
 
-If you want to 
+## Screenshots:
+

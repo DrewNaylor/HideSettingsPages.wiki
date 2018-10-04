@@ -8,3 +8,6 @@ Currently, `CrLf2Semicolon` is available in [HideSettingsPages\CrLf2Semicolon](h
 
 Main window, after pasting in a page list and clicking the "Replace CrLf characters with semicolons" button:
 ![](https://github.com/DrewNaylor/HideSettingsPages/blob/master/docs/images/CrLf2Semicolon-replaced-chars.png?raw=true)
+
+About window, next to main window:
+![](https://github.com/DrewNaylor/HideSettingsPages/blob/master/docs/images/CrLf2Semicolon-about.png?raw=true)

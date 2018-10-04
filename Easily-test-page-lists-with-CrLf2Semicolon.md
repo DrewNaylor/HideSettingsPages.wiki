@@ -4,6 +4,8 @@ Today (October 3, 2018), I present `CrLf2Semicolon`, a new piece of software tha
 
 Currently, `CrLf2Semicolon` is available in [HideSettingsPages\CrLf2Semicolon](https://github.com/DrewNaylor/HideSettingsPages/tree/master/CrLf2Semicolon). I don't have a CI thing set up yet, but I probably should.
 
+"Select all" buttons are placed underneath both the Input and Output textboxes for easier copying/pasting/deleting in case `Ctrl+A` doesn't work. There isn't a "Copy to clipboard" button for the Output textbox yet, but that's something I want to implement in the future at some point.
+
 ## Screenshots:
 
 Main window, after pasting in a page list and clicking the "Replace CrLf characters with semicolons" button:

@@ -8,6 +8,8 @@ Next, showing only certain pages:
 
 ![](https://github.com/DrewNaylor/HideSettingsPages/blob/master/docs/images/HideSettingsPages-showonly.png?raw=true)
 
+[CrLf2Semicolon screenshots](../../Easily-test-page-lists-with-CrLf2Semicolon#screenshots)
+
 Many more screenshots need to be taken. These include:
 
 - File, Options, and Help menu screenshots.
